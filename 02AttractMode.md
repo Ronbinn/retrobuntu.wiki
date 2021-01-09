@@ -21,7 +21,7 @@ After compiling, It's possible to create a deb file using [checkinstall](https:/
 ## Install my deb package
 Alternatively you can download and install this package, compiled from me.
 ```
-wget https://github.com/Ronbinn/retrobuntu/raw/main/roles/retro/files/attractmode.deb
+wget "https://www.dropbox.com/s/t6hgjya8ff1g92g/attractmode.deb?dl=1"
 dpkg -i attractmode.deb
 ```
 But you'll need to manually install it's dependencies.
