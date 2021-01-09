@@ -6,9 +6,9 @@ wget https://github.com/antonioginer/GroovyMAME/releases/download/gm0226sr017s/g
 aunpack groovymame64_0226.017s_linux.tar.bz2
 mv groovymame /usr/local/bin/
 ```
-As this is just the executable, we will install original mame from repositories to get all the dependencies.
+As this is just the executable, we will install original mame from repositories to get all the dependencies. Latest groovymame also needs xorg-dev package
 ```
-apt-get install mame
+apt-get install mame xorg-dev
 ```
 It's a good idea to create a `mame.ini` configuration file with this command
 ```
