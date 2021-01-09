@@ -41,9 +41,9 @@ Info based on https://kernel-team.pages.debian.net/kernel-handbook/ch-common-tas
 ## Install my precompiled kernel
 Alternativelly you can download and install these packages, patched and compiled from me.
 ```
-wget https://github.com/ronbinn/retrobuntu/raw/main/roles/retro/files/kernel15/linux-image-5.9.16_5.9.16-1_amd64.deb
-wget https://github.com/ronbinn/retrobuntu/raw/main/roles/retro/files/kernel15/linux-headers-5.9.16_5.9.16-1_amd64.deb
-wget https://github.com/ronbinn/retrobuntu/raw/main/roles/retro/files/kernel15/linux-libc-dev_5.9.16-1_amd64.deb
+wget "https://www.dropbox.com/s/bvpzpcqtji4aky4/linux-image-5.9.16_5.9.16-1_amd64.deb?dl=1"
+wget "https://www.dropbox.com/s/gi6q03x6qfq2suj/linux-headers-5.9.16_5.9.16-1_amd64.deb?dl=1"
+wget "https://www.dropbox.com/s/ghimievgzvliogw/linux-libc-dev_5.9.16-1_amd64.deb?dl=1"
 dpkg -i linux-image-5.9.16_5.9.16-1_amd64.deb
 dpkg -i linux-headers-5.9.16_5.9.16-1_amd64.deb
 dpkg -i linux-libc-dev_5.9.16-1_amd64.deb
