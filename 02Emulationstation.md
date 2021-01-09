@@ -21,7 +21,7 @@ After compiling, It's possible to create a deb file using [checkinstall](https:/
 ## Install my deb package
 Alternatively you can download and install this package, compiled from me.
 ```
-wget https://github.com/Ronbinn/retrobuntu/raw/main/roles/retro/files/emulationstation.deb
+wget "https://www.dropbox.com/s/63fu84nfztz8rlb/emulationstation.deb?dl=1"
 dpkg -i emulationstation.deb
 ```
 But you'll need to manually install it's dependencies.
