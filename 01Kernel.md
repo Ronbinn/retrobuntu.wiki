@@ -1,7 +1,7 @@
 ## Compile a 15khz patched kernel
 Install needed packages and dependencies.
 ```
-apt-get install build-essential fakeroot atool
+apt-get install build-essential fakeroot atool dwarves
 apt build-dep linux
 ```
 
@@ -24,7 +24,7 @@ patch -p1 < ../01_linux_15khz.diff
 patch -p1 < ../02_linux_15khz_interlaced_mode_fix.diff
 ```
 
-Copy system's kernel configuration and compile.
+Copy system's kernel configuration and compile. It's also possible to get the configuration file from a [ubuntu official kernel](https://kernel.ubuntu.com/~kernel-ppa/mainline/?C=N;O=D) (inside linux-modules deb file).
 ```
 cp /boot/config-5.9.0-4-amd64 .config
 make clean
