@@ -19,7 +19,7 @@ make install
 After compiling, It's possible to create a deb file using [checkinstall](https://wiki.debian.org/CheckInstall). That's how I created mine.
 
 ## Install my deb package
-Alternatively you can download and install this package, compiled from me.
+Alternatively you can download and install this package. I've compiled it from [Retropie's emulationstation fork](https://github.com/RetroPie/EmulationStation), because it adds a cli option to launch the frontend in vertical mode. I've also added [this patch](https://github.com/RetroPie/EmulationStation/issues/595#issuecomment-723138355) from [GvMariani](https://github.com/GvMariani), to keep resource files inside /usr/share.
 ```
 wget "https://www.dropbox.com/s/os4ckss40b9zlyx/emulationstation64.deb?dl=1"
 dpkg -i emulationstation64.deb
