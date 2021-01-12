@@ -7,15 +7,15 @@ apt build-dep linux
 
 Download kernel and patches from https://github.com/D0023R/linux_kernel_15khz
 ```
-wget https://kernel.org/pub/linux/kernel/v5.x/linux-5.9.16.tar.xz
-wget https://raw.githubusercontent.com/D0023R/linux_kernel_15khz/master/linux-5.9/01_linux_15khz.diff
-wget https://raw.githubusercontent.com/D0023R/linux_kernel_15khz/master/linux-5.9/02_linux_15khz_interlaced_mode_fix.diff
+wget https://kernel.org/pub/linux/kernel/v5.x/linux-5.10.7.tar.gz 
+wget https://github.com/D0023R/linux_kernel_15khz/raw/master/linux-5.10/01_linux_15khz.diff
+wget https://github.com/D0023R/linux_kernel_15khz/raw/master/linux-5.10/02_linux_15khz_interlaced_mode_fix.diff
 ```
 
 Extract kernel sources and change dir.
 ```
-aunpack linux-5.9.16.tar.xz
-cd linux-5.9.16
+aunpack linux-5.10.7.tar.gz
+cd linux-5.10.7
 ```
 
 Apply the patches.
@@ -26,15 +26,15 @@ patch -p1 < ../02_linux_15khz_interlaced_mode_fix.diff
 
 Copy system's kernel configuration and compile. It's also possible to get the configuration file from a [ubuntu official kernel](https://kernel.ubuntu.com/~kernel-ppa/mainline/?C=N;O=D) (inside linux-modules deb file).
 ```
-cp /boot/config-5.9.0-4-amd64 .config
+cp /boot/config-5.10.0-1-amd64 .config
 make clean
 make deb-pkg
 ```
 Install
 ```
-dpkg -i linux-image-5.9.16_5.9.16-1_amd64.deb
-dpkg -i linux-headers-5.9.16_5.9.16-1_amd64.deb
-dpkg -i linux-libc-dev_5.9.16-1_amd64.deb
+dpkg -i linux-image-5.10.6_5.10.6-1_amd64.deb
+dpkg -i linux-headers-5.10.6_5.10.6-1_amd64.deb
+dpkg -i linux-libc-dev_5.10.6-1_amd64.deb
 ```
 Info based on https://kernel-team.pages.debian.net/kernel-handbook/ch-common-tasks.html#s-kernel-org-package
 
@@ -43,12 +43,12 @@ Alternativelly you can download and install these packages, patched and compiled
 
 https://www.dropbox.com/sh/4o5wwbywu90uybk/AABH3aCCi6ZmkZfySPQ7fX4ba?dl=0
 ```
-wget "https://www.dropbox.com/s/bvpzpcqtji4aky4/linux-image-5.9.16_5.9.16-1_amd64.deb?dl=1"
-wget "https://www.dropbox.com/s/gi6q03x6qfq2suj/linux-headers-5.9.16_5.9.16-1_amd64.deb?dl=1"
-wget "https://www.dropbox.com/s/ghimievgzvliogw/linux-libc-dev_5.9.16-1_amd64.deb?dl=1"
-dpkg -i linux-image-5.9.16_5.9.16-1_amd64.deb
-dpkg -i linux-headers-5.9.16_5.9.16-1_amd64.deb
-dpkg -i linux-libc-dev_5.9.16-1_amd64.deb
+wget "https://www.dropbox.com/s/qbbcu7djjn0ui5o/linux-image-5.10.6_5.10.6-1_amd64.deb?dl=1"
+wget "https://www.dropbox.com/s/omotuv56bvhclue/linux-headers-5.10.6_5.10.6-1_amd64.deb?dl=1"
+wget "https://www.dropbox.com/s/uuubs3s4z7l7oll/linux-libc-dev_5.10.6-1_amd64.deb?dl=1"
+dpkg -i linux-image-5.10.6_5.10.6-1_amd64.deb
+dpkg -i linux-headers-5.10.6_5.10.6-1_amd64.deb
+dpkg -i linux-libc-dev_5.10.6-1_amd64.deb
 ```
 
 ## Modify boot parameters
