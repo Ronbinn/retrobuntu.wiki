@@ -7,15 +7,15 @@ apt build-dep linux
 
 Download kernel and patches from https://github.com/D0023R/linux_kernel_15khz
 ```
-wget https://kernel.org/pub/linux/kernel/v5.x/linux-5.10.7.tar.gz 
+wget https://kernel.org/pub/linux/kernel/v5.x/linux-5.10.6.tar.gz 
 wget https://github.com/D0023R/linux_kernel_15khz/raw/master/linux-5.10/01_linux_15khz.diff
 wget https://github.com/D0023R/linux_kernel_15khz/raw/master/linux-5.10/02_linux_15khz_interlaced_mode_fix.diff
 ```
 
 Extract kernel sources and change dir.
 ```
-aunpack linux-5.10.7.tar.gz
-cd linux-5.10.7
+aunpack linux-5.10.6.tar.gz
+cd linux-5.10.6
 ```
 
 Apply the patches.
