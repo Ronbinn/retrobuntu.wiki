@@ -7,15 +7,15 @@ apt build-dep linux
 
 Download kernel and patches from https://github.com/D0023R/linux_kernel_15khz
 ```
-wget https://kernel.org/pub/linux/kernel/v5.x/linux-5.10.6.tar.gz 
+wget https://kernel.org/pub/linux/kernel/v5.x/linux-5.10.7.tar.gz 
 wget https://github.com/D0023R/linux_kernel_15khz/raw/master/linux-5.10/01_linux_15khz.diff
 wget https://github.com/D0023R/linux_kernel_15khz/raw/master/linux-5.10/02_linux_15khz_interlaced_mode_fix.diff
 ```
 
 Extract kernel sources and change dir.
 ```
-aunpack linux-5.10.6.tar.gz
-cd linux-5.10.6
+aunpack linux-5.10.7.tar.gz
+cd linux-5.10.7
 ```
 
 Apply the patches.
@@ -32,9 +32,9 @@ make deb-pkg
 ```
 Install
 ```
-dpkg -i linux-image-5.10.6_5.10.6-1_amd64.deb
-dpkg -i linux-headers-5.10.6_5.10.6-1_amd64.deb
-dpkg -i linux-libc-dev_5.10.6-1_amd64.deb
+dpkg -i linux-image-5.10.7_5.10.7-1_amd64.deb
+dpkg -i linux-headers-5.10.7_5.10.7-1_amd64.deb
+dpkg -i linux-libc-dev_5.10.7-1_amd64.deb
 ```
 Info based on https://kernel-team.pages.debian.net/kernel-handbook/ch-common-tasks.html#s-kernel-org-package
 
@@ -43,12 +43,12 @@ Alternativelly you can download and install these packages, patched and compiled
 
 https://www.dropbox.com/sh/4o5wwbywu90uybk/AABH3aCCi6ZmkZfySPQ7fX4ba?dl=0
 ```
-wget "https://www.dropbox.com/s/qbbcu7djjn0ui5o/linux-image-5.10.6_5.10.6-1_amd64.deb?dl=1"
-wget "https://www.dropbox.com/s/omotuv56bvhclue/linux-headers-5.10.6_5.10.6-1_amd64.deb?dl=1"
-wget "https://www.dropbox.com/s/uuubs3s4z7l7oll/linux-libc-dev_5.10.6-1_amd64.deb?dl=1"
-dpkg -i linux-image-5.10.6_5.10.6-1_amd64.deb
-dpkg -i linux-headers-5.10.6_5.10.6-1_amd64.deb
-dpkg -i linux-libc-dev_5.10.6-1_amd64.deb
+wget "https://www.dropbox.com/s/gtetevygk90toh3/linux-image-5.10.7_5.10.7-1_amd64.deb?dl=1"
+wget "https://www.dropbox.com/s/x9nakcjvb6ktq2z/linux-headers-5.10.7_5.10.7-1_amd64.deb?dl=1"
+wget "https://www.dropbox.com/s/jg03xji1q72ocr9/linux-libc-dev_5.10.7-1_amd64.deb?dl=1"
+dpkg -i linux-image-5.10.7_5.10.7-1_amd64.deb
+dpkg -i linux-headers-5.10.7_5.10.7-1_amd64.deb
+dpkg -i linux-libc-dev_5.10.7-1_amd64.deb
 ```
 
 ## Modify boot parameters
