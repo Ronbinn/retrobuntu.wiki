@@ -1,6 +1,6 @@
-[Attract mode](http://attractmode.org/) is a easy to use emulator front-end. I like it because it autodetects emulators installed on your system and configures them. It's perfect for MAME.
+[Attract mode](http://attractmode.org/) is a easy to use emulator front-end. I like it because it autodetects emulators installed on your system and configures them. It has a lot of [filtering options](https://github.com/mickelson/attract/wiki/Example-filters), so It's perfect for MAME.
 
-It also has some cool vertical themes, like [this](http://forum.attractmode.org/index.php?topic=2120.0) or [this](http://forum.attractmode.org/index.php?topic=3387.0).
+There are some cool vertical themes for AM, like [this](http://forum.attractmode.org/index.php?topic=2120.0) or [this](http://forum.attractmode.org/index.php?topic=3387.0).
 
 ## Compile it yourself
 Install compilation dependencies.
