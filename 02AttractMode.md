@@ -41,3 +41,4 @@ Terminal=false
 Type=Application
 Categories=Game
 ```
+It's possible to add an icon to the desktop file too, official attract mode icon can be found [here](http://forum.attractmode.org/index.php?topic=2576.0).
