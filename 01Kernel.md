@@ -30,6 +30,8 @@ cp /boot/config-5.10.0-1-amd64 .config
 make clean
 make deb-pkg
 ```
+See [here](https://unix.stackexchange.com/questions/293642/attempting-to-compile-kernel-yields-a-certification-error) for certificate errors.
+
 Install
 ```
 dpkg -i linux-image-5.10.7_5.10.7-1_amd64.deb
