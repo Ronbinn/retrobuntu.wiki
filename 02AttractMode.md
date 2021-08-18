@@ -5,7 +5,7 @@ There are some cool vertical themes for AM, like [this](http://forum.attractmode
 ## Compile it yourself
 Install compilation dependencies.
 ```
-apt-get install libsfml-dev libavutil-dev libxft-dev libavcodec-dev libavformat-dev libswscale-dev libjpeg62-dev libopenal-dev libglu1-mesa-dev
+apt-get install libsfml-dev libavutil-dev libxft-dev libavcodec-dev libavformat-dev libswscale-dev libjpeg-dev libopenal-dev libglu1-mesa-dev
 ```
 Download and extract the source code from [their github](https://github.com/mickelson/attract).
 ```
