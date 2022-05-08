@@ -54,9 +54,13 @@ dpkg -i linux-libc.deb
 ```
 
 ## Modify boot parameters
-By default debian and ubuntu installer uses grub so we need to edit /etc/default/grub file. 
+By default debian and ubuntu installer uses grub so we need to edit /etc/default/grub file.
 ```
 GRUB_CMDLINE_LINUX_DEFAULT="vga=0x311 video=VGA-1:640x480iec"'
+```
+I'm using VGA output. Check all the outputs with 
+```
+for p in /sys/class/drm/*/status; do con=${p%/status}; echo -n "${con#*/card?-}: "; cat $p; done
 ```
 Run 'update-grub' command and poweroff.
 
