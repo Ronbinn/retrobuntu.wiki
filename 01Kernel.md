@@ -45,12 +45,12 @@ Alternativelly you can download and install these packages, patched and compiled
 
 https://www.dropbox.com/sh/4o5wwbywu90uybk/AABH3aCCi6ZmkZfySPQ7fX4ba?dl=0
 ```
-wget "https://www.dropbox.com/s/gtetevygk90toh3/linux-image-5.10.7_5.10.7-1_amd64.deb?dl=1"
-wget "https://www.dropbox.com/s/x9nakcjvb6ktq2z/linux-headers-5.10.7_5.10.7-1_amd64.deb?dl=1"
-wget "https://www.dropbox.com/s/jg03xji1q72ocr9/linux-libc-dev_5.10.7-1_amd64.deb?dl=1"
-dpkg -i linux-image-5.10.7_5.10.7-1_amd64.deb
-dpkg -i linux-headers-5.10.7_5.10.7-1_amd64.deb
-dpkg -i linux-libc-dev_5.10.7-1_amd64.deb
+wget "https://www.dropbox.com/s/sgjou506ja2p9pf/linux-image-5.15.15_5.15.15-1_amd64.deb?dl=1" -O linux-image.deb
+wget "https://www.dropbox.com/s/gq7n2qwt67wp532/linux-headers-5.15.15_5.15.15-1_amd64.deb?dl=1" -O linux-headers.deb
+wget "https://www.dropbox.com/s/ln0n1if37wfbvlb/linux-libc-dev_5.15.15-1_amd64.deb?dl=1" -O linux-libc.deb
+dpkg -i linux-image.deb
+dpkg -i linux-headers.deb
+dpkg -i linux-libc.deb
 ```
 
 ## Modify boot parameters
