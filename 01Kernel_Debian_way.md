@@ -1,4 +1,14 @@
 ## Compile a 15khz patched kernel
+Add backports repositories and install latest longterm kernel (5.15 when I wrote this)
+
+```
+echo "deb http://deb.debian.org/debian bullseye-backports main" >> /etc/apt/sources.list
+echo "deb-src http://deb.debian.org/debian bullseye-backports main" >> /etc/apt/sources.list
+sed -i 's/main/main contrib non-free/g' /etc/apt/sources.list
+apt-get update
+apt-get install linux-image-5.15.0-0.bpo.3-amd64
+```
+
 Install needed packages and dependencies.
 ```
 apt-get install build-essential fakeroot atool dwarves
