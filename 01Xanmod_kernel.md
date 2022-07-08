@@ -37,3 +37,16 @@ cp ../config .config
 make clean
 make deb-pkg
 ```
+
+## Install my precompiled kernel
+Alternativelly you can download and install these packages, patched and compiled from me. I've uploaded them to dropbox
+
+https://www.dropbox.com/sh/4o5wwbywu90uybk/AABH3aCCi6ZmkZfySPQ7fX4ba?dl=0
+```
+wget "https://www.dropbox.com/s/xff6k28x67cyl7z/linux-image-5.15.53-xanmod1_5.15.53-xanmod1-1_amd64.deb?dl=1" -O linux-image.deb
+wget "https://www.dropbox.com/s/ql8otgl4xjn0scg/linux-headers-5.15.53-xanmod1_5.15.53-xanmod1-1_amd64.deb?dl=1" -O linux-headers.deb
+wget "https://www.dropbox.com/s/evf4nuyxjct5fgr/linux-libc-dev_5.15.53-xanmod1-1_amd64.deb?dl=1" -O linux-libc.deb
+dpkg -i linux-image.deb
+dpkg -i linux-headers.deb
+dpkg -i linux-libc.deb
+```
