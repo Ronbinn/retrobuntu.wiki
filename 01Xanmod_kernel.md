@@ -1,6 +1,6 @@
 Install compilation dependencies
 ```
-apt-get install build-essential fakeroot atool dwarves atool
+apt-get install build-essential fakeroot atool dwarves atool zstd
 apt build-dep linux
 ```
 
