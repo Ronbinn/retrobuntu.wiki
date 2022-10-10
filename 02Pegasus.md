@@ -20,4 +20,15 @@ make
 make install
 ```
 
-https://www.dropbox.com/s/fmmrarr84pgeigq/pegasus.tar.gz?dl=1
+## Install my compiled binary
+Alternatively you can download my binary. Extract it and copy to /usr/local/bin
+```
+wget "https://www.dropbox.com/s/fmmrarr84pgeigq/pegasus.tar.gz?dl=1"
+aunpack pegasus.tar.gz
+mv pegasus-fe /usr/local/bin/
+```
+But you'll need to manually install it's dependencies.
+```
+apt install qml-module-qtquick2 qml-module-qtquick-window2 libsdl2-2.0-0 libqt5-sql5
+```
+
