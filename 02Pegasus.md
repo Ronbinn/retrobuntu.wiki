@@ -20,4 +20,4 @@ make
 make install
 ```
 
-After compiling, It's possible to create a deb file using [checkinstall](https://wiki.debian.org/CheckInstall).
+https://www.dropbox.com/s/fmmrarr84pgeigq/pegasus.tar.gz?dl=1
