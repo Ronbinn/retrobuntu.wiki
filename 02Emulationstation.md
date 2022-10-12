@@ -2,7 +2,7 @@
 ## Compile it yourself
 Install compilation dependencies.
 ```
-apt-get install libsdl2-dev libboost-system-dev libboost-filesystem-dev libboost-date-time-dev libboost-locale-dev libfreeimage-dev libfreetype6-dev libeigen3-dev libcurl4-openssl-dev libasound2-dev libgl1-mesa-dev cmake
+apt-get install libsdl2-dev libboost-system-dev libboost-filesystem-dev libboost-date-time-dev libboost-locale-dev libfreeimage-dev libfreetype6-dev libeigen3-dev libcurl4-openssl-dev libasound2-dev libgl1-mesa-dev cmake libvlc-dev rapidjson-dev
 ```
 Clone their [github repo](https://github.com/Aloshi/EmulationStation).
 ```
