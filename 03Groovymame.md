@@ -8,7 +8,7 @@ mv groovymame /usr/local/bin/
 ```
 As this is just the executable, we will install original mame from repositories to get all the dependencies. Latest groovymame also needs xorg-dev package
 ```
-apt-get install mame xorg-dev
+apt install mame xorg-dev
 ```
 It's a good idea to create a `mame.ini` configuration file with this command
 ```
@@ -19,7 +19,7 @@ Visit it's [official forum](http://forum.arcadecontrols.com/index.php?board=52.0
 Install mame compilation dependencies, clone GroovyMAME's github repository and compile.
 ```
 apt build-dep mame
-apt-get install linux-headers-generic libdrm-dev linux-libc-dev qt5-qmake
+apt install git linux-headers-generic libdrm-dev linux-libc-dev qt5-qmake
 git clone https://github.com/antonioginer/GroovyMAME
 cd GroovyMAME
 make
@@ -31,7 +31,7 @@ make QT_HOME=/usr/lib/x86_64-linux-gnu/qt5
 ```
 To compile a 32 bit version from a 64 bit system...
 ```
-apt-get install gcc-multilib g++-multilib
+apt install gcc-multilib g++-multilib
 make PTR64=0
 ```
 It's a loooooong compilation.
