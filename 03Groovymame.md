@@ -35,3 +35,10 @@ apt install gcc-multilib g++-multilib
 make PTR64=0
 ```
 It's a loooooong compilation.
+
+As an extra, it's also posible to compile standalone switchres
+```
+git clone https://github.com/antonioginer/switchres
+cd switchres
+make
+```
